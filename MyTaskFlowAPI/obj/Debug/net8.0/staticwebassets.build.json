@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "bXzPQHGtEU6MC94BO5KZlr2JsxZVvLz8kqCA0XFTXYw=",
+  "Source": "MyTaskFlowAPI",
+  "BasePath": "_content/MyTaskFlowAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
